@@ -1,0 +1,9 @@
+main:
+  - title: "Articoli"
+    url: /posts/
+  - title: "Categorie"
+    url: /categories/
+  - title: "Tag"
+    url: /tags/
+  - title: "Chi Sono"
+    url: /about/
